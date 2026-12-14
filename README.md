@@ -15,3 +15,17 @@ git push -u origin main
 
 Si eres juan
 git -n naiara
+# Integrantes
+
+Ivan
+Juan
+Gorka
+
+# Tecnologías
+SupaBase
+GitHub
+Office
+VS Code
+
+# Estado Actual
+En preparación
