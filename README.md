@@ -11,6 +11,8 @@ git push -u origin tu-nombre
 Para pushear a la rama main
 git push -u origin main
 
+Hoal
+
 
 Ohh mai gat si si si gorka dice que le toquemos la rama que es pública.
 Si eres juan
