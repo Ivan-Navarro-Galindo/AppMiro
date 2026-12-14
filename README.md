@@ -13,8 +13,11 @@ git push -u origin main
 
 Hoal
 
+
+Ohh mai gat si si si gorka dice que le toquemos la rama que es pública.
 Si eres juan
 git -n naiara
+mmm
 # Integrantes
 
 Ivan
