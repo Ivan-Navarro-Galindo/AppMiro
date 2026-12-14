@@ -1,7 +1,7 @@
 # AppMiro
 Una app o varias para la transformación de la era de las cavernas a la era contemporanea
 
-
+Hola este es el conflicto soy Juan
 ## PROTOCOLOS 
 # Gits
 
