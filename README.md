@@ -6,8 +6,12 @@ Una app o varias para la transformación de la era de las cavernas a la era cont
 # Gits
 
 Para pushear a vuestra rama individual
-
 git push -u origin tu-nombre
+
+Para pushear a la rama main
+git push -u origin main
+
+
 
 Si eres juan
 git -n naiara
