@@ -11,7 +11,7 @@ git push -u origin tu-nombre
 Para pushear a la rama main
 git push -u origin main
 
-
+Hoal
 
 Si eres juan
 git -n naiara
